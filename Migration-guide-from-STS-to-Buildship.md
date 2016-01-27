@@ -1,4 +1,4 @@
-WORK IN PROGRESS - Please disregard any information on this page until this notice is removed.
+WORK IN PROGRESS - Please ignore any information on this page until this label is removed.
 
 # Motivation 
 
