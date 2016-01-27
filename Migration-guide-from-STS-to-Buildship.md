@@ -1,4 +1,4 @@
-WORK IN PROGRESS - Please ignore any information on this page until this label is removed.
+**WORK IN PROGRESS - Please ignore any information on this page until this label is removed.**
 
 # Motivation 
 
@@ -17,6 +17,11 @@ If absolutely needed -> postpone the migration
 - Support renaming for eclipse projects, or de-duplicate naming conflicts with a non-Gradle project
 
 The complete list of STS features is available in [1]
+
+# Distinction between the plugins
+
+STS and buildship use the same labels
+Explain which one is which
 
 # Resources
 
