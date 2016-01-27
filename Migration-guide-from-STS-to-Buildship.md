@@ -1,3 +1,5 @@
+WORK IN PROGRESS - Please disregard any information on this page until this notice is removed.
+
 # Motivation 
 
 STS Gradle integration development discontinued.
