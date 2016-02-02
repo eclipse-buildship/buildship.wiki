@@ -48,8 +48,9 @@ _Buildship run configurations page: Toolbar > Run configurations dropdown > Run 
 _STS run configurations page: Toolbar > External Tools Configurations dropdown > External tools Configurations... > Gradle Build_  
 <a href="images/migration/sts-run-configurations.png"><img src="images/migration/sts-run-configurations.png" width="300"></a>
 
-_Gradle context menu on projects_  
-TODO
+_Buildship and STS Gradle context menu on projects_  
+<a href="images/migration/buildship-context-menu.png"><img src="images/migration/buildship-context-menu.png" width="300"></a>
+<a href="images/migration/buildship-context-menu.png"><img src="images/migration/buildship-context-menu.png" width="300"></a>
 
 # Migration process
 
