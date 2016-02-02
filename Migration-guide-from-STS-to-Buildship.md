@@ -31,15 +31,15 @@ _File > Import > Other..._
 _Window > Show View > Other..._  
 <a href="images/migration/views.png"><img src="images/migration/views.png" width="300"></a>
 
-_STS task view (sts-task-view.png) and Buildship task view_  
+_Buildship task view and STS task view (sts-task-view.png)_  
 <a href="images/migration/sts-task-view.png"><img src="images/migration/sts-task-view.png" width="300"></a>
 <a href="images/migration/buildship-task-view.png"><img src="images/migration/buildship-task-view.png" width="300"></a>
 
-_STS launch shortcut and Buildship launch shortcut_  
-<a href="images/migration/sts-launch-shortcut.png"><img src="images/migration/sts-launch-shortcut.png" width="300"></a>
+_Buildship launch shortcut and STS launch shortcut_  
 <a href="images/migration/buildship-launch-shortcut.png"><img src="images/migration/buildship-launch-shortcut.png" width="300"></a>
+<a href="images/migration/sts-launch-shortcut.png"><img src="images/migration/sts-launch-shortcut.png" width="300"></a>
 
-_STS build launch shortcut and Buildship Test launch Shortcut_  
+_Buildship test launch shortcut and STS build launch shortcut_  
 TODO
 
 _Toolbar > Run configurations dropdown > Run Configurations… > Gradle Project and _Toolbar > Toolbar > External Tools Configurations dropdown > External tools Configurations > Gradle Build_  
