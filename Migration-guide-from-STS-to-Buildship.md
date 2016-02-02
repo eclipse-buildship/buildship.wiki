@@ -1,4 +1,4 @@
-<a href="images/migration/new-project.png"><img src="../images/migration/new-project.png" width="300"></a>
+<a href="images/migration/new-project.png"><img src="images/migration/new-project.png" width="300"></a>
 **WORK IN PROGRESS – Please ignore any information on this page until this label is removed.**
 
 # Motivation 
