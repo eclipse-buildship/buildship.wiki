@@ -50,7 +50,7 @@ _STS run configurations page: Toolbar > External Tools Configurations dropdown >
 
 _Buildship and STS Gradle context menu on projects_  
 <a href="images/migration/buildship-context-menu.png"><img src="images/migration/buildship-context-menu.png" width="300"></a>
-<a href="images/migration/buildship-context-menu.png"><img src="images/migration/buildship-context-menu.png" width="300"></a>
+<a href="images/migration/sts-context-menu.png"><img src="images/migration/sts-context-menu.png" width="300"></a>
 
 # Migration process
 
