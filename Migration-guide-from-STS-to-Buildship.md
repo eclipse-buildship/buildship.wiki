@@ -1,28 +1,81 @@
-**WORK IN PROGRESS - Please ignore any information on this page until this label is removed.**
+**WORK IN PROGRESS – Please ignore any information on this page until this label is removed.**
 
 # Motivation 
 
-STS Gradle integration development discontinued.
-Buildship: official  Gradle integration from Gradle Inc, eclipse.org project, part of popular EPP packages.
-Aim of the document: provide smooth transition from STS to Buildship.
+Many Eclipse users still use the Gradle Eclipse integration provided by SpringSource [1] as part of the Spring Tool Suite. But, as Buildship became an eclipse.org project, the STS developers are planning to stop the development of the Gradle integration plugin in favour of Buildship.
+
+The aim of this document is to provide a comparison between the two projects and to give precise steps how to migrate from one toolset to another.
+
+The first section will compare the two plugins. The second one gives an overview on Eclipse when both Buildship and STS Gradle is installed and how to tell the two plugin's contributions apart. The third section will give a detailed list of steps how to migrate from STS to Buildship.
 
 # Features missing from Buildship
 
-Planned features
-If absolutely needed -> postpone the migration
+There are a few features which is still yet to come to Buildship but already part of the STS plugin. You should consider these differences before starting the migration.
 
-- Automatically run tasks on Gradle project import
-- Allow Buildship setting files to be shared between developers
-- Import subset of modules from a multi-module build
-- Support renaming for eclipse projects, or de-duplicate naming conflicts with a non-Gradle project
+- Run tasks automatically upon project import.
+- Allow buildship settings file to be shared between the developers.
+- Import a subset of modules from a multi-module build
 
-The complete list of STS features is available in [1]
+The complete list of STS features is available at [2].
 
-# Distinction between the plugins
+# Distinction between the plugin contributions
 
-STS and buildship use the same labels
-Explain which one is which
+A common use-case for the migration when both Buildship and STS Gradle is installed in Eclipse at the same time. But since both plugins provide similar UI contributions, it is hard to distinguish which one belongs to what plugin. Here is a short comparison
 
-# Resources
+_File > New > Other..._ (new-project.png)
+_File > Import > Other..._ (import-project.png)
+_Window > Show View > Other..._ (views.png)
+STS Task view (sts-task-view.png) and Buildship task view (buildship-task-view.png)
+STS launch shortcut and Buildship launch shortcut
+Run Configurations vs external tools configurations
+Toolbar > Run configurations dropdown > Run Configurations… > Gradle Project () and Toolbar > Toolbar > External tools configurations dropdown > External tools Configurations > Gradle Build
 
-[1] STS plugin documentation: https://github.com/spring-projects/eclipse-integration-gradle/wiki
+# Migration process
+
+## Basic migration process using clean import
+
+Buildship 1.0.9 provides option to do clean import projects. All the users have to do is use the Buildship import wizard, specify the root project location and perform a clean import. 
+
+Detailed steps to execute migration with clean import
+- Install the latest Buildship release. Detailed installation instructions can be found here [3].
+- Note the root project location of the project you want to migrate
+- Delete the projects from the workspace (without deleting them physically).
+- Open the Buildship project import wizard and specify the root project location.
+-  Optionally set the advanced options (Used Gradle versions, jvm argument, etc.) and check the project import preview.
+- Click _Finish_ to execute the import.
+- During the import process Buildship detects that the project already contains Eclipse descriptors. Choose the Overwrite option to perform a clean import.
+- Wait for the job to finish and verify the projects if they are properly set up (no build errors, etc).
+
+## Advanced migration process keeping the project descriptors
+
+Some users might have a custom setup which he wants to keep from the original setup, for instance additional local jars are present on the classpath or custom filters are set on the project.
+
+To perform a successful migration the user has have to perform the same migration process described above, but this tim, the eclipse descriptors won't be overwritten. The downside is that the user has to do some manual cleanup at the end of the process. 
+
+Detailed steps to execute migration keeping the project descriptors
+- Install the latest Buildship release. Detailed installation instructions can be found here [3].
+- Note the root project location of the project you want to migrate
+- Delete the projects from the workspace (without deleting them physically).
+- Open the Buildship project import wizard and specify the root project location.
+-  Optionally set the advanced options (Used Gradle versions, jvm argument, etc.) and check the project import preview.
+- Click _Finish_ to execute the import.
+- During the import process Buildship detects that the project already contains Eclipse descriptors. Choose the Keep option to preserve the existing project descriptors.
+- Wait for the job to finish
+- In the project/package explorer disable filtering hidden files.
+- For all Eclipse projects open the `.project` file and delete the following line defining the STS Gradle nature: `<nature>org.springsource.ide.eclipse.gradle.core.nature</nature>`
+- For all Eclipse projects open the `.classpath` file and
+    - ensure that the following line is not present: `<classpathentry exported="true" kind="con" path="org.springsource.ide.eclipse.gradle.classpathcontainer"/>`
+- add the following entry under the `<classpath>` node : `<classpathentry kind="con" path="org.eclipse.buildship.core.gradleclasspathcontainer"/>`
+- For all projects delete the `.settings/gradle` folder.
+
+# Validation
+Either of the migration scenarios should result in list of configured Eclipse projects. Note that Buildship doesn't support partial imports so all modules from the Gradle build will be included in the workspace.
+
+
+
+# References
+
+[1] Spring Tool Suite website: https://spring.io/tools  
+[2] STS plugin documentation: https://github.com/spring-projects/eclipse-integration-gradle/wiki#documentation  
+[3] Buildship installations page: https://github.com/eclipse/buildship/blob/master/docs/user/Installation.md
+ 
