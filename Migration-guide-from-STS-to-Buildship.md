@@ -1,4 +1,3 @@
-<a href="images/migration/new-project.png"><img src="images/migration/new-project.png" width="300"></a>
 **WORK IN PROGRESS – Please ignore any information on this page until this label is removed.**
 
 # Motivation 
@@ -24,28 +23,28 @@ The complete list of STS features is available at [2].
 A common use-case for the migration when both Buildship and STS Gradle is installed in Eclipse at the same time. But since both plugins provide similar UI contributions, it is hard to distinguish which one belongs to what plugin. Here is a short comparison
 
 _File > New > Other..._  
-<a href="../images/migration/new-project.png"><img src="../images/migration/new-project.png" width="300"></a>
+<a href="images/migration/new-project.png"><img src="images/migration/new-project.png" width="300"></a>
 
 _File > Import > Other..._  
-<a href="../images/migration/import-project.png"><img src="../images/migration/import-project.png" width="300"></a>
+<a href="images/migration/import-project.png"><img src="images/migration/import-project.png" width="300"></a>
 
 _Window > Show View > Other..._  
-<a href="../images/migration/views.png"><img src="../images/migration/views.png" width="300"></a>
+<a href="images/migration/views.png"><img src="images/migration/views.png" width="300"></a>
 
 _STS task view (sts-task-view.png) and Buildship task view_  
-<a href="../images/migration/sts-task-view.png"><img src="../images/migration/sts-task-view.png" width="300"></a>
-<a href="../images/migration/buildship-task-view.png"><img src="../images/migration/buildship-task-view.png" width="300"></a>
+<a href="images/migration/sts-task-view.png"><img src="images/migration/sts-task-view.png" width="300"></a>
+<a href="images/migration/buildship-task-view.png"><img src="images/migration/buildship-task-view.png" width="300"></a>
 
 _STS launch shortcut and Buildship launch shortcut_  
-<a href="../images/migration/sts-launch-shortcut.png"><img src="../images/migration/sts-launch-shortcut.png" width="300"></a>
-<a href="../images/migration/buildship-launch-shortcut.png"><img src="../images/migration/buildship-launch-shortcut.png" width="300"></a>
+<a href="images/migration/sts-launch-shortcut.png"><img src="images/migration/sts-launch-shortcut.png" width="300"></a>
+<a href="images/migration/buildship-launch-shortcut.png"><img src="images/migration/buildship-launch-shortcut.png" width="300"></a>
 
 _STS build launch shortcut and Buildship Test launch Shortcut_  
 TODO
 
 _Toolbar > Run configurations dropdown > Run Configurations… > Gradle Project and _Toolbar > Toolbar > External Tools Configurations dropdown > External tools Configurations > Gradle Build_  
-<a href="../images/migration/sts-run-configurations.png"><img src="../images/migration/sts-run-configurations.png" width="300"></a>
-<a href="../images/migration/buildship-run-configurations.png"><img src="../images/migration/buildship-run-configurations.png" width="300"></a>
+<a href="images/migration/sts-run-configurations.png"><img src="images/migration/sts-run-configurations.png" width="300"></a>
+<a href="images/migration/buildship-run-configurations.png"><img src="images/migration/buildship-run-configurations.png" width="300"></a>
 
 _Gradle context menu on projects_  
 TODO
