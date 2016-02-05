@@ -184,22 +184,22 @@ Sometimes it a requirement to keep the Eclipse project descriptors. The import w
 8. Wait for the import job to finish.
 9. Disable the hidden file filter in the Project/Package Explorer.
 10. For all workspace projects change the files as follows:
-_.project_:  
-delete the STS Gradle nature definition
+    * _.project_ file:  
+        * delete the STS Gradle nature definition
 
     <nature>org.springsource.ide.eclipse.gradle.core.nature</nature>
 
-_.classpath_:  
-delete the Gradle classpath container if exists
+    * _.classpath_ file:  
+        * delete the Gradle classpath container if exists
 
     <classpathentry exported="true" kind="con" path="org.springsource.ide.eclipse.gradle.classpathcontainer"/>
 
-add the Gradle classpath container to all Java project:
+        * add the Gradle classpath container to all Java project:
 
     <classpathentry kind="con" path="org.eclipse.buildship.core.gradleclasspathcontainer"/>
 
-_.settings_:  
-delete the `.settings/gradle` folder.
+    * _.settings_ folder:  
+        * delete the `.settings/gradle` subfolder.
 
 # Uninstall STS Gradle
 
