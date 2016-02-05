@@ -153,7 +153,7 @@ Starting from version 1.0.9 Buildship provides on option to perform a clean proj
 4. Open the Buildship import wizard and specify the root project location.
     * Optionally set the advanced options (Gradle version, JVM argument, etc.) and check the project import preview.
 5. Click _Finish_ to execute the import.
-6. When prompted choose the **Overwrite** the Eclipse descriptors option.
+6. When prompted choose the **Overwrite** Eclipse descriptors option.
 7. Wait for the job to finish and verify that all projects have been set up properly. 
 
 <table border="0">
