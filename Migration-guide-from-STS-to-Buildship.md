@@ -153,7 +153,7 @@ Starting from version 1.0.9 Buildship provides on option to perform a clean proj
 4. Open the Buildship import wizard and specify the root project location.
     * Optionally set the advanced options (Gradle version, JVM argument, etc.) and check the project import preview.
 5. Click _Finish_ to execute the import.
-6. When prompted choose the _Overwrite_ the Eclipse descriptors option.
+6. When prompted choose the **Overwrite** the Eclipse descriptors option.
 7. Wait for the job to finish and verify that all projects have been set up properly. 
 
 <table border="0">
@@ -180,7 +180,7 @@ Starting from version 1.0.9 Buildship provides on option to perform a clean proj
 Sometimes it is not allowed to overwrite the Eclipse project descriptors. In this case the import wizard still can be used, only the 'overwriting project descriptors' should be skipped. The downside is that some manual cleanup has to be done after the import finishes. Below the detailed steps how to execute the migration without overwriting the project descriptors.
 
 1. Follow step 1 to 5 from the previous section.
-2. When prompted choose the _Keep_ Eclipse descriptors option.
+2. When prompted choose the **Keep** Eclipse descriptors option.
 8. Wait for the import job to finish.
 9. In the project/package explorer disable filtering hidden files.
 10. For all Eclipse projects open the `.project` file and delete the following line defining the STS Gradle nature: `<nature>org.springsource.ide.eclipse.gradle.core.nature</nature>`
