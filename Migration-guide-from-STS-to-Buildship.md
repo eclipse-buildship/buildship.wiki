@@ -159,21 +159,18 @@ Starting from version 1.0.9 Buildship provides on option to perform a clean proj
 <table border="0">
   <tr>
     <td align="center">
-<a href="images/migration/clean-migration-1.png"><img src="images/migration/clean-migration-1.png" width="200"></a>
+<a href="images/migration/clean-migration-2.png"><img src="images/migration/clean-migration-2.png" width="300"></a>
     </td>
     <td align="center">
-<a href="images/migration/clean-migration-2.png"><img src="images/migration/clean-migration-2.png" width="200"></a>
-    </td>
-    <td align="center">
-<a href="images/migration/clean-migration-3.png"><img src="images/migration/clean-migration-3.png" width="200"></a>
+<a href="images/migration/clean-migration-3.png"><img src="images/migration/clean-migration-3.png" width="300"></a>
     </td>
   </tr>
   <tr>
     <td align="center">
-<a href="images/migration/clean-migration-4.png"><img src="images/migration/clean-migration-4.png" width="200"></a>
+<a href="images/migration/clean-migration-4.png"><img src="images/migration/clean-migration-4.png" width="300"></a>
     </td>
     <td align="center">
-<a href="images/migration/clean-migration-5.png"><img src="images/migration/clean-migration-5.png" width="200"></a>
+<a href="images/migration/clean-migration-5.png"><img src="images/migration/clean-migration-5.png" width="300"></a>
     </td>
   </tr>
 </table>
