@@ -10,13 +10,13 @@ The aim of this document is to provide a comparison between the two projects and
 
 There are a few differences between the tools in terms of features. You should consider these differences before starting the migration.
 
-## Features only supported by Buildship**  
+## Features only supported by Buildship
 - **Latest Tooling API**: Each Buildship release come with the latest and greatest Tooling API version which provides the best possible IDE experience for the clients.
 - **No transient dependencies**: Each project imported into Eclipse has a direct reference to all of its dependencies so that the classpath does not rely on which project exports what version of dependencies in what order.
 - **Execution visualization**: The Executions view provides an overview how much time each steps in a build takes.
 - **Native test execution**: Users can select a Java cype or method from Java editor or from the Executions view and can launch it as Gradle test. It won't be executed by Eclipse's Junit launcher, instead Gradle will execute the test [via the Tooling API](https://docs.gradle.org/2.6/release-notes#tooling-api-testlauncher).
 
-## Features only supported by STS Gradle**  
+## Features only supported by STS Gradle
 - **Import task execution**: Users can specify tasks to be executed before the project is imported into the workspace ([link](https://github.com/spring-projects/eclipse-integration-gradle/wiki/Gradle-Import-Wizard#use-case-1-execute-cleaneclipse-eclipse-before-importing)).
 - **Shareable settings file**: The project import settings  saved in the project folders can be shared between developers ([link, last section](https://github.com/spring-projects/eclipse-integration-gradle/wiki/Gradle-Import-Wizard#enable-dependency-management)).
 - **Partial import**: Clients can decide to import only a subset of modules from a multi-module build ([link](https://github.com/spring-projects/eclipse-integration-gradle/wiki/Gradle-Import-Wizard#importing-existing-gradle-projects)).
