@@ -156,6 +156,28 @@ Starting from version 1.0.9 Buildship provides on option to perform a clean proj
 6. When prompted choose the _Overwrite_ the Eclipse descriptors option.
 7. Wait for the job to finish and verify that all projects have been set up properly. 
 
+<table border="0">
+  <tr>
+    <td align="center">
+<a href="images/migration/clean-migration-1.png"><img src="images/migration/clean-migration-1.png" width="200"></a>
+    </td>
+    <td align="center">
+<a href="images/migration/clean-migration-2.png"><img src="images/migration/clean-migration-2.png" width="200"></a>
+    </td>
+    <td align="center">
+<a href="images/migration/clean-migration-3.png"><img src="images/migration/clean-migration-3.png" width="200"></a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+<a href="images/migration/clean-migration-4.png"><img src="images/migration/clean-migration-4.png" width="200"></a>
+    </td>
+    <td align="center">
+<a href="images/migration/clean-migration-5.png"><img src="images/migration/clean-migration-5.png" width="200"></a>
+    </td>
+  </tr>
+</table>
+
 ## Advanced migration process keeping the project descriptors
 
 Some users might have a custom setup which he wants to keep from the original setup, for instance additional local jars are present on the classpath or custom filters are set on the project.
