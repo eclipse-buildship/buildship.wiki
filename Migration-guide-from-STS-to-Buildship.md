@@ -62,9 +62,24 @@ Dialog (<i>Window > Show View > Other...</i>)
 </table>
 
 **Task views
-_Buildship task view and STS task view_  
+<table border="0">
+  <tr>
+    <td align="center">
+Buildship task view
+    </td>
+    <td align="center">
+STS task view
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
 <a href="images/migration/sts-task-view.png"><img src="images/migration/sts-task-view.png" width="300"></a>
+    </td>
+    <td align="center">
 <a href="images/migration/buildship-task-view.png"><img src="images/migration/buildship-task-view.png" width="300"></a>
+    </td>
+  </tr>
+</table>
 
 _Buildship launch shortcut and STS launch shortcut_  
 <a href="images/migration/buildship-launch-shortcut.png"><img src="images/migration/buildship-launch-shortcut.png" width="300"></a>
