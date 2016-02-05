@@ -191,4 +191,42 @@ If none of your project use the STS Gradle integration anymore, then you might w
     - On Mac: Menu > Eclipse > About Eclipse
 - Click the _Installation Details_ button
 - On the _Installed Software_ page select the Gradle IDE and click uninstall.
-- Click Finish in the new dialog and restart Eclipse when asked.
+- Click Finish in the new dialog.
+- Restart Eclipse when asked
+
+<table border="0">
+  <tr>
+    <td align="center">
+Open about page
+    </td>
+    <td align="center">
+Installation details
+    </td>
+    <td align="center">
+Installated software
+    </td>
+    <td align="center">
+Uninstall software dialog
+    </td>
+    <td align="center">
+Restart Eclipse
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+<a href="images/migration/uninstall-1.png"><img src="images/migration/uninstall-1.png" width="300"></a>
+    </td>
+    <td align="center">
+<a href="images/migration/uninstall-2.png"><img src="images/migration/uninstall-2.png" width="300"></a>
+    </td>
+    <td align="center">
+<a href="images/migration/uninstall-3.png"><img src="images/migration/uninstall-3.png" width="300"></a>
+    </td>
+    <td align="center">
+<a href="images/migration/uninstall-4.png"><img src="images/migration/uninstall-4.png" width="300"></a>
+    </td>
+    <td align="center">
+<a href="images/migration/uninstall-5.png"><img src="images/migration/uninstall-5.png" width="300"></a>
+    </td>
+  </tr>
+</table>
