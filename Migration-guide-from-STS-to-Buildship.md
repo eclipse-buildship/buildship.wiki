@@ -186,12 +186,9 @@ Sometimes it a requirement to keep the Eclipse project descriptors. The import w
 10. For all workspace projects change the files as follows:
     * _.project_ file:  
         * delete the STS Gradle nature definition: `<nature>org.springsource.ide.eclipse.gradle.core.nature</nature>`.
-
     * _.classpath_ file:  
-        * delete the Gradle classpath container if exists `<classpathentry exported="true" kind="con" path="org.springsource.ide.eclipse.gradle.classpathcontainer"/>`.
-
+        * delete the Gradle classpath container if exists: `<classpathentry exported="true" kind="con" path="org.springsource.ide.eclipse.gradle.classpathcontainer"/>`.
         * add the Gradle classpath container to all Java project: `<classpathentry kind="con" path="org.eclipse.buildship.core.gradleclasspathcontainer"/>`.
-
     * _.settings_ folder:  
         * delete the `.settings/gradle` subfolder.
 
