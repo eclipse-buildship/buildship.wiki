@@ -121,14 +121,14 @@ STS (<i>Toolbar > External Tools Configurations dropdown > External tools Config
   </tr>
 </table>
 
-**Project context menu**
+**Context menu**
 <table border="0">
   <tr>
     <td align="center">
-Buildship
+Buildship project context menu
     </td>
     <td align="center">
-STS
+STS project context menu
     </td>
   </tr>
   <tr>
