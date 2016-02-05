@@ -163,6 +163,7 @@ Some users might have a custom setup which he wants to keep from the original se
 To perform a successful migration the user has have to perform the same migration process described above, but this tim, the eclipse descriptors won't be overwritten. The downside is that the user has to do some manual cleanup at the end of the process. 
 
 Detailed steps to execute migration keeping the project descriptors
+
 1. Install the latest Buildship release. Detailed installation instructions can be found here [3].
 2. Note the root project location of the project you want to migrate
 3. Delete the projects from the workspace (without deleting them physically).
@@ -174,7 +175,7 @@ Detailed steps to execute migration keeping the project descriptors
 9. In the project/package explorer disable filtering hidden files.
 10. For all Eclipse projects open the `.project` file and delete the following line defining the STS Gradle nature: `<nature>org.springsource.ide.eclipse.gradle.core.nature</nature>`
 11. For all Eclipse projects open the `.classpath` file and
-    - ensure that the following line is not present: `<classpathentry exported="true" kind="con" path="org.springsource.ide.eclipse.gradle.classpathcontainer"/>`
+    * ensure that the following line is not present: `<classpathentry exported="true" kind="con" path="org.springsource.ide.eclipse.gradle.classpathcontainer"/>`
 12. add the following entry under the `<classpath>` node : `<classpathentry kind="con" path="org.eclipse.buildship.core.gradleclasspathcontainer"/>`
 13. For all projects delete the `.settings/gradle` folder.
 
