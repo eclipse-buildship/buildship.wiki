@@ -27,7 +27,7 @@ Please note, that the Buildship team is working hard to implement all missing fe
 
 A common use-case for the migration when both Buildship and STS Gradle is installed in Eclipse at the same time. But since both plugins provide similar UI contributions, it is hard to distinguish which one belongs to what plugin. Here is a short comparison:
 
-**Wizards**  
+**Wizards**
 <table border="0">
   <tr>
     <td align="center">
@@ -61,7 +61,7 @@ Dialog (<i>Window > Show View > Other...</i>)
   </tr>
 </table>
 
-**Task views
+**Task views**
 <table border="0">
   <tr>
     <td align="center">
@@ -81,18 +81,45 @@ STS task view
   </tr>
 </table>
 
-_Buildship launch shortcut and STS launch shortcut_  
+**Launch shortcut**
+<table border="0">
+  <tr>
+    <td align="center">
+Buildship test launch shortcut
+    </td>
+    <td align="center">
+STS launch shortcut
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
 <a href="images/migration/buildship-launch-shortcut.png"><img src="images/migration/buildship-launch-shortcut.png" width="300"></a>
+    </td>
+    <td align="center">
 <a href="images/migration/sts-launch-shortcut.png"><img src="images/migration/sts-launch-shortcut.png" width="300"></a>
+    </td>
+  </tr>
+</table>
 
-_Buildship test launch shortcut and STS build launch shortcut_  
-TODO
-
-_Buildship run configurations page: Toolbar > Run configurations dropdown > Run Configurations... > Gradle_  
+**Run configurations**
+<table border="0">
+  <tr>
+    <td align="center">
+Buildship (<i>Toolbar > Run configurations dropdown > Run Configurations... > Gradle</i>)
+    </td>
+    <td align="center">
+STS (<i>Toolbar > External Tools Configurations dropdown > External tools Configurations... > Gradle Build</i>)
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
 <a href="images/migration/buildship-run-configurations.png"><img src="images/migration/buildship-run-configurations.png" width="300"></a>
-
-_STS run configurations page: Toolbar > External Tools Configurations dropdown > External tools Configurations... > Gradle Build_  
+    </td>
+    <td align="center">
 <a href="images/migration/sts-run-configurations.png"><img src="images/migration/sts-run-configurations.png" width="300"></a>
+    </td>
+  </tr>
+</table>
 
 _Buildship and STS Gradle context menu on projects_  
 <a href="images/migration/buildship-context-menu.png"><img src="images/migration/buildship-context-menu.png" width="300"></a>
