@@ -121,9 +121,25 @@ STS (<i>Toolbar > External Tools Configurations dropdown > External tools Config
   </tr>
 </table>
 
-_Buildship and STS Gradle context menu on projects_  
+**Project context menu**
+<table border="0">
+  <tr>
+    <td align="center">
+Buildship
+    </td>
+    <td align="center">
+STS
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
 <a href="images/migration/buildship-context-menu.png"><img src="images/migration/buildship-context-menu.png" width="300"></a>
+    </td>
+    <td align="center">
 <a href="images/migration/sts-context-menu.png"><img src="images/migration/sts-context-menu.png" width="300"></a>
+    </td>
+  </tr>
+</table>
 
 # Migration process
 
