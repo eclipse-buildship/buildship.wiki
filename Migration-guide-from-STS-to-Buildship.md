@@ -185,14 +185,14 @@ Either of the migration scenarios should result in list of configured Eclipse pr
 
 # Uninstall STS Gradle
 
-If none of your project use the STS Gradle integration anymore, then you might want to uninstall the plugin itself. Removing features from Eclipse is a bit hidden, but it can be done with with the following steps.
+If none of your projects use the STS Gradle integration anymore, then you might want to uninstall the STS plugin itself. Removing features from Eclipse is a bit hidden, but it can be done with with the following steps.
 - Open the Eclipse about page.
-    - On Linux/Windows: Menu > Help > About Eclipse
-    - On Mac: Menu > Eclipse > About Eclipse
+    - On Linux/Windows: _Menu > Help > About Eclipse_.
+    - On Mac: _Menu > Eclipse > About Eclipse_.
 - Click the _Installation Details_ button
-- On the _Installed Software_ page select the Gradle IDE and click uninstall.
-- Click Finish in the new dialog.
-- Restart Eclipse when asked
+- On the _Installed Software_ page select the Gradle IDE and click _Uninstall_.
+- Click _Finish_ in the new dialog.
+- Restart Eclipse when asked.
 
 <table border="0">
   <tr>
