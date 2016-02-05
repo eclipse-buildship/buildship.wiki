@@ -179,24 +179,15 @@ Starting from version 1.0.9 Buildship provides on option to perform a clean proj
 
 Sometimes it is not allowed to overwrite the Eclipse project descriptors. In this case the import wizard still can be used, only the 'overwriting project descriptors' should be skipped. The downside is that some manual cleanup has to be done after the import finishes. Below the detailed steps how to execute the migration without overwriting the project descriptors.
 
-1. Install the latest Buildship release. Detailed installation instructions can be found here [3].
-2. Note the root project location of the project you want to migrate
-3. Delete the projects from the workspace (without deleting them physically).
-4. Open the Buildship project import wizard and specify the root project location.
-5.  Optionally set the advanced options (Used Gradle versions, jvm argument, etc.) and check the project import preview.
-6. Click _Finish_ to execute the import.
-7. During the import process Buildship detects that the project already contains Eclipse descriptors. Choose the Keep option to preserve the existing project descriptors.
-8. Wait for the job to finish
+1. Follow step 1 to 5 from the previous section.
+2. When prompted choose the _Keep_ Eclipse descriptors option.
+8. Wait for the import job to finish.
 9. In the project/package explorer disable filtering hidden files.
 10. For all Eclipse projects open the `.project` file and delete the following line defining the STS Gradle nature: `<nature>org.springsource.ide.eclipse.gradle.core.nature</nature>`
 11. For all Eclipse projects open the `.classpath` file and
     * ensure that the following line is not present: `<classpathentry exported="true" kind="con" path="org.springsource.ide.eclipse.gradle.classpathcontainer"/>`
 12. add the following entry under the `<classpath>` node : `<classpathentry kind="con" path="org.eclipse.buildship.core.gradleclasspathcontainer"/>`
 13. For all projects delete the `.settings/gradle` folder.
-
-# Validation
-
-Either of the migration scenarios should result in list of configured Eclipse projects. Note that Buildship doesn't support partial imports so all modules from the Gradle build will be included in the workspace.
 
 # Uninstall STS Gradle
 
