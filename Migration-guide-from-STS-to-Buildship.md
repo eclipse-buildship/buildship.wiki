@@ -175,19 +175,31 @@ Starting from version 1.0.9 Buildship provides on option to perform a clean proj
   </tr>
 </table>
 
-## Advanced migration process keeping the project descriptors
+## Advanced migration process using existing project descriptors
 
-Sometimes it is not allowed to overwrite the Eclipse project descriptors. In this case the import wizard still can be used, only the 'overwriting project descriptors' should be skipped. The downside is that some manual cleanup has to be done after the import finishes. Below the detailed steps how to execute the migration without overwriting the project descriptors.
+Sometimes it a requirement to keep the Eclipse project descriptors. The import wizard still can be used, only at the last step the user should select the option to keep the descriptors. The downside is that some manual cleanup has to be done after the import finishes. Below the detailed steps how to execute the migration without overwriting the project descriptors.
 
 1. Follow step 1 to 5 from the previous section.
 2. When prompted choose the **Keep** Eclipse descriptors option.
 8. Wait for the import job to finish.
-9. In the project/package explorer disable filtering hidden files.
-10. For all Eclipse projects open the `.project` file and delete the following line defining the STS Gradle nature: `<nature>org.springsource.ide.eclipse.gradle.core.nature</nature>`
-11. For all Eclipse projects open the `.classpath` file and
-    * ensure that the following line is not present: `<classpathentry exported="true" kind="con" path="org.springsource.ide.eclipse.gradle.classpathcontainer"/>`
-12. add the following entry under the `<classpath>` node : `<classpathentry kind="con" path="org.eclipse.buildship.core.gradleclasspathcontainer"/>`
-13. For all projects delete the `.settings/gradle` folder.
+9. Disable the hidden file filter in the Project/Package Explorer.
+10. For all workspace projects change the files as follows:
+_.project_:  
+delete the STS Gradle nature definition
+
+    <nature>org.springsource.ide.eclipse.gradle.core.nature</nature>
+
+_.classpath_:  
+delete the Gradle classpath container if exists
+
+    <classpathentry exported="true" kind="con" path="org.springsource.ide.eclipse.gradle.classpathcontainer"/>
+
+add the Gradle classpath container to all Java project:
+
+    <classpathentry kind="con" path="org.eclipse.buildship.core.gradleclasspathcontainer"/>
+
+_.settings_:  
+delete the `.settings/gradle` folder.
 
 # Uninstall STS Gradle
 
