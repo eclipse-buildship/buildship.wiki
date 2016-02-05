@@ -25,17 +25,43 @@ Please note, that the Buildship team is working hard to implement all missing fe
 
 # Distinction between the plugin contributions
 
-A common use-case for the migration when both Buildship and STS Gradle is installed in Eclipse at the same time. But since both plugins provide similar UI contributions, it is hard to distinguish which one belongs to what plugin. Here is a short comparison
+A common use-case for the migration when both Buildship and STS Gradle is installed in Eclipse at the same time. But since both plugins provide similar UI contributions, it is hard to distinguish which one belongs to what plugin. Here is a short comparison:
 
-_File > New > Other..._  
+**Wizards**  
+<table border="0">
+  <tr>
+    <td align="center">
+New project (<i>File > New > Other...</i>)
+    </td>
+    <td align="center">
+Import project (<i>File > Import > Other...</i>)
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
 <a href="images/migration/new-project.png"><img src="images/migration/new-project.png" width="300"></a>
-
-_File > Import > Other..._  
+    </td>
+    <td align="center">
 <a href="images/migration/import-project.png"><img src="images/migration/import-project.png" width="300"></a>
+    </td>
+  </tr>
+</table>
 
-_Window > Show View > Other..._  
+**Views selection dialog**
+<table border="0">
+  <tr>
+    <td align="center">
+Dialog (<i>Window > Show View > Other...</i>)
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
 <a href="images/migration/views.png"><img src="images/migration/views.png" width="300"></a>
+    </td>
+  </tr>
+</table>
 
+**Task views
 _Buildship task view and STS task view_  
 <a href="images/migration/sts-task-view.png"><img src="images/migration/sts-task-view.png" width="300"></a>
 <a href="images/migration/buildship-task-view.png"><img src="images/migration/buildship-task-view.png" width="300"></a>
