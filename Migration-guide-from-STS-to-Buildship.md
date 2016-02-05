@@ -145,10 +145,9 @@ STS project context menu
 
 ## Basic migration process using clean import
 
-Buildship 1.0.9 provides option to do clean import projects. All the users have to do is use the Buildship import wizard, specify the root project location and perform a clean import. 
+Starting from version 1.0.9 Buildship provides on option to perform a clean project import via the import wizard. Buildship automatically detects if there is an existing project descriptor at the project folder and prompts the user to keep or override these files. Unless there are advanced setting stored in the Eclipse descriptors, users should choose to override the files. Below the detailed steps execute migration using clean import.
 
-Detailed steps to execute migration with clean import
-- Install the latest Buildship release. Detailed installation instructions can be found [here (https://github.com/eclipse/buildship/blob/master/docs/user/Installation.md).
+- Install the latest Buildship release. Download locations and instructions are in the [Buildship user documentation] (https://github.com/eclipse/buildship/blob/master/docs/user/Installation.md).
 - Note the root project location of the project you want to migrate
 - Delete the projects from the workspace (without deleting them physically).
 - Open the Buildship project import wizard and specify the root project location.
