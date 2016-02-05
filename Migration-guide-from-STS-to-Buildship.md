@@ -145,7 +145,7 @@ STS project context menu
 
 ## Basic migration process using clean import
 
-Starting from version 1.0.9 Buildship provides on option to perform a clean project import via the import wizard. Buildship automatically detects if there is an existing project descriptor at the project folder and prompts the user to keep or override these files. Unless there are advanced setting stored in the Eclipse descriptors, users should choose to override the files. Below the detailed steps execute migration using clean import.
+Starting from version 1.0.9 Buildship provides on option to perform a clean project import via the import wizard. Buildship automatically detects if there is an existing project descriptor at the project folder and prompts the user to keep or override these files. Unless there are advanced setting stored in the Eclipse descriptors, users should choose to override the files. Below the detailed steps to execute migration using clean import.
 
 1. Install the latest Buildship release. Download locations and instructions are in the [Buildship user documentation] (https://github.com/eclipse/buildship/blob/master/docs/user/Installation.md).
 2. Note the root module location of the project you want to migrate.
@@ -177,11 +177,7 @@ Starting from version 1.0.9 Buildship provides on option to perform a clean proj
 
 ## Advanced migration process keeping the project descriptors
 
-Some users might have a custom setup which he wants to keep from the original setup, for instance additional local jars are present on the classpath or custom filters are set on the project.
-
-To perform a successful migration the user has have to perform the same migration process described above, but this tim, the eclipse descriptors won't be overwritten. The downside is that the user has to do some manual cleanup at the end of the process. 
-
-Detailed steps to execute migration keeping the project descriptors
+Sometimes it is not allowed to overwrite the Eclipse project descriptors. In this case the import wizard still can be used, only the 'overwriting project descriptors' should be skipped. The downside is that some manual cleanup has to be done after the import finishes. Below the detailed steps how to execute the migration without overwriting the project descriptors.
 
 1. Install the latest Buildship release. Detailed installation instructions can be found here [3].
 2. Note the root project location of the project you want to migrate
