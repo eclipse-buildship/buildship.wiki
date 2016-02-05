@@ -197,10 +197,10 @@ If none of your projects use the STS Gradle integration anymore, then you might 
 <table border="0">
   <tr>
     <td align="center">
-Open about page
+Menu item
     </td>
     <td align="center">
-Installation details
+About Eclipse dialog
     </td>
     <td align="center">
 Installated software
