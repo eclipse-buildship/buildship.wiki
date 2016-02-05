@@ -154,7 +154,7 @@ Starting from version 1.0.9 Buildship provides on option to perform a clean proj
     * Optionally set the advanced options (Gradle version, JVM argument, etc.) and check the project import preview.
 5. Click _Finish_ to execute the import.
 6. When prompted choose the _Overwrite_ the Eclipse descriptors option.
-7. Wait for the job to finish and verify the projects if they are properly set up.
+7. Wait for the job to finish and verify that all projects have been set up properly. 
 
 ## Advanced migration process keeping the project descriptors
 
