@@ -2,29 +2,26 @@
 
 # Motivation
 
-Many Eclipse users still use the Gradle Eclipse integration [provided by SpringSource](https://spring.io/tools) as part of the Spring Tool Suite. But, as Buildship became an eclipse.org project, the STS developers are planning to [stop the development of the Gradle integration plugin](http://docs.spring.io/sts/nan/v372/NewAndNoteworthy.html) in favour of Buildship.
+Many Eclipse users still use the Gradle Eclipse integration [provided by SpringSource](https://spring.io/tools) as part of the Spring Tool Suite. But as Buildship became an eclipse.org project, the STS developers are planning to abandon their Gradle tooling (http://docs.spring.io/sts/nan/v372/NewAndNoteworthy.html) and will switch to Buildship.
 
-The aim of this document is to provide a comparison between the two projects and to give precise steps how to migrate from one toolset to another.
-
-The first section will compare the two plugins. The second one gives an overview on Eclipse when both Buildship and STS Gradle is installed and how to tell the two plugin's contributions apart. The third section will give a detailed list of steps how to migrate from STS to Buildship.
+The aim of this document is to provide a comparison between the two projects and to give precise steps how to migrate from the STS Gradle integration to Buildship.
 
 # Differences between Buildship and STS Gradle
 
 There are a few differences between the tools in terms of features. You should consider these differences before starting the migration.
 
-**Features only supported by Buildship**  
-- Transient closure on the dependencies.
-- Build execution visualization.
-- Test execution via the Tooling API.
-- Always ships with the latest Tooling API.
+## Features only supported by Buildship**  
+- **Latest Tooling API**: Each Buildship release come with the latest and greatest Tooling API version which provides the best possible IDE experience for the clients.
+- **No transient dependencies**: Each project imported into Eclipse has a direct reference to all of its dependencies so that the classpath does not rely on which project exports what version of dependencies in what order.
+- **Execution visualization**: The Executions view provides an overview how much time each steps in a build takes.
+- **Native test execution**: Users can select a Java cype or method from Java editor or from the Executions view and can launch it as Gradle test. It won't be executed by Eclipse's Junit launcher, instead Gradle will execute the test [via the Tooling API](https://docs.gradle.org/2.6/release-notes#tooling-api-testlauncher).
 
-**Features only supported by STS Gradle**  
-- [Can run tasks automatically upon project import](https://github.com/spring-projects/eclipse-integration-gradle/wiki/Gradle-Import-Wizard#use-case-1-execute-cleaneclipse-eclipse-before-importing)
-- Allow Buildship settings file to be shared between the developers (see last section of [this] (https://github.com/spring-projects/eclipse-integration-gradle/wiki/Gradle-Import-Wizard#enable-dependency-management)).
-- Import a subset of modules from a multi-module build ([link](https://github.com/spring-projects/eclipse-integration-gradle/wiki/Gradle-Import-Wizard#importing-existing-gradle-projects)).
+## Features only supported by STS Gradle**  
+- **Import task execution**: Users can specify tasks to be executed before the project is imported into the workspace ([link](https://github.com/spring-projects/eclipse-integration-gradle/wiki/Gradle-Import-Wizard#use-case-1-execute-cleaneclipse-eclipse-before-importing)).
+- **Shareable settings file**: The project import settings  saved in the project folders can be shared between developers ([link, last section](https://github.com/spring-projects/eclipse-integration-gradle/wiki/Gradle-Import-Wizard#enable-dependency-management)).
+- **Partial import**: Clients can decide to import only a subset of modules from a multi-module build ([link](https://github.com/spring-projects/eclipse-integration-gradle/wiki/Gradle-Import-Wizard#importing-existing-gradle-projects)).
 
-Please note, that the Buildship team is working hard to achieve (and exceed!) feature parity.
-
+Please note, that the Buildship team is working hard to implement all missing features.
 
 # Distinction between the plugin contributions
 
