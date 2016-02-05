@@ -197,7 +197,7 @@ If none of your projects use the STS Gradle integration anymore, then you might 
 <table border="0">
   <tr>
     <td align="center">
-Menu item
+About Eclipse menu entry
     </td>
     <td align="center">
 About Eclipse dialog
