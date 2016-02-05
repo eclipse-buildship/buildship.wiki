@@ -1,22 +1,30 @@
-**WORK IN PROGRESS – Please ignore any information on this page until this label is removed.**
+﻿**WORK IN PROGRESS – Please ignore any information on this page until this label is removed.**
 
-# Motivation 
+# Motivation
 
-Many Eclipse users still use the Gradle Eclipse integration provided by SpringSource [1] as part of the Spring Tool Suite. But, as Buildship became an eclipse.org project, the STS developers are planning to stop the development of the Gradle integration plugin in favour of Buildship.
+Many Eclipse users still use the Gradle Eclipse integration [provided by SpringSource](https://spring.io/tools) as part of the Spring Tool Suite. But, as Buildship became an eclipse.org project, the STS developers are planning to [stop the development of the Gradle integration plugin](http://docs.spring.io/sts/nan/v372/NewAndNoteworthy.html) in favour of Buildship.
 
 The aim of this document is to provide a comparison between the two projects and to give precise steps how to migrate from one toolset to another.
 
 The first section will compare the two plugins. The second one gives an overview on Eclipse when both Buildship and STS Gradle is installed and how to tell the two plugin's contributions apart. The third section will give a detailed list of steps how to migrate from STS to Buildship.
 
-# Features missing from Buildship
+# Differences between Buildship and STS Gradle
 
-There are a few features which is still yet to come to Buildship but already part of the STS plugin. You should consider these differences before starting the migration.
+There are a few differences between the tools in terms of features. You should consider these differences before starting the migration.
 
-- Run tasks automatically upon project import.
-- Allow Buildship settings file to be shared between the developers.
-- Import a subset of modules from a multi-module build
+**Features only supported by Buildship**  
+- Transient closure on the dependencies.
+- Build execution visualization.
+- Test execution via the Tooling API.
+- Always ships with the latest Tooling API.
 
-The complete list of STS features is available at [2].
+**Features only supported by STS Gradle**  
+- [Can run tasks automatically upon project import](https://github.com/spring-projects/eclipse-integration-gradle/wiki/Gradle-Import-Wizard#use-case-1-execute-cleaneclipse-eclipse-before-importing)
+- Allow Buildship settings file to be shared between the developers (see last section of [this] (https://github.com/spring-projects/eclipse-integration-gradle/wiki/Gradle-Import-Wizard#enable-dependency-management)).
+- Import a subset of modules from a multi-module build ([link](https://github.com/spring-projects/eclipse-integration-gradle/wiki/Gradle-Import-Wizard#importing-existing-gradle-projects)).
+
+Please note, that the Buildship team is working hard to achieve (and exceed!) feature parity.
+
 
 # Distinction between the plugin contributions
 
@@ -59,7 +67,7 @@ _Buildship and STS Gradle context menu on projects_
 Buildship 1.0.9 provides option to do clean import projects. All the users have to do is use the Buildship import wizard, specify the root project location and perform a clean import. 
 
 Detailed steps to execute migration with clean import
-- Install the latest Buildship release. Detailed installation instructions can be found here [3].
+- Install the latest Buildship release. Detailed installation instructions can be found [here (https://github.com/eclipse/buildship/blob/master/docs/user/Installation.md).
 - Note the root project location of the project you want to migrate
 - Delete the projects from the workspace (without deleting them physically).
 - Open the Buildship project import wizard and specify the root project location.
@@ -91,13 +99,15 @@ Detailed steps to execute migration keeping the project descriptors
 - For all projects delete the `.settings/gradle` folder.
 
 # Validation
+
 Either of the migration scenarios should result in list of configured Eclipse projects. Note that Buildship doesn't support partial imports so all modules from the Gradle build will be included in the workspace.
 
+# Uninstall STS Gradle
 
-
-# References
-
-[1] Spring Tool Suite website: https://spring.io/tools  
-[2] STS plugin documentation: https://github.com/spring-projects/eclipse-integration-gradle/wiki#documentation  
-[3] Buildship installations page: https://github.com/eclipse/buildship/blob/master/docs/user/Installation.md
- 
+If none of your project use the STS Gradle integration anymore, then you might want to uninstall the plugin itself. Removing features from Eclipse is a bit hidden, but it can be done with with the following steps.
+- Open the Eclipse about page.
+    - On Linux/Windows: Menu > Help > About Eclipse
+    - On Mac: Menu > Eclipse > About Eclipse
+- Click the _Installation Details_ button
+- On the _Installed Software_ page select the Gradle IDE and click uninstall.
+- Click Finish in the new dialog and restart Eclipse when asked.
