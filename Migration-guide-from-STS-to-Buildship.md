@@ -221,20 +221,21 @@ image4
   </tr>
   <tr>
     <td align="center">
-<a href="images/migration/package-explorer1.png"><img src="images/migration/package-explorer1.png" width="300"></a>
+<a href="images/migration/package-explorer-1.png"><img src="images/migration/package-explorer-1.png" width="300"></a>
     </td>
     <td align="center">
-<a href="images/migration/package-explorer2.png"><img src="images/migration/package-explorer2.png" width="300"></a>
+<a href="images/migration/package-explorer-2.png"><img src="images/migration/package-explorer-2.png" width="300"></a>
     </td>
     <td align="center">
-<a href="images/migration/project-explorer1.png"><img src="images/migration/project-explorer1.png" width="300"></a>
+<a href="images/migration/project-explorer-1.png"><img src="images/migration/project-explorer-1.png" width="300"></a>
     </td>
     <td align="center">
-<a href="images/migration/project-explorer2.png"><img src="images/migration/project-explorer2.png" width="300"></a>
+<a href="images/migration/project-explorer-2.png"><img src="images/migration/project-explorer-2.png" width="300"></a>
     </td>
   </tr>
 </table>
 
+TODO: add example project
 
 # Uninstall STS Gradle
 
