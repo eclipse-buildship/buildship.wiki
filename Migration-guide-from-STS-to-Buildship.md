@@ -209,7 +209,7 @@ It might be a requirement to keep the Eclipse project descriptors. The import wi
     <td align="center" colspan="2">
 Show hidden files in Package Explorer view
     </td>
-    <td align="center">
+    <td align="center" colspan="2">
 Show hidden files in Project Explorer view
     </td>
   </tr>
