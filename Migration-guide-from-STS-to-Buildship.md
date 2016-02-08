@@ -2,23 +2,23 @@
 
 # Motivation
 
-Many Eclipse users still use the Gradle Eclipse integration [rovided by SpringSource as part of the [Spring Tool Suite](https://spring.io/tools). But as Buildship became an eclipse.org project, the STS developers are planning to [abandon](http://docs.spring.io/sts/nan/v372/NewAndNoteworthy.html) their Gradle tooling and will switch to Buildship.
+Many Eclipse users still use the Gradle Eclipse integration provided by SpringSource as part of the [Spring Tool Suite](https://spring.io/tools). But as Buildship became an eclipse.org project, the STS developers are planning to [abandon](http://docs.spring.io/sts/nan/v372/NewAndNoteworthy.html) their Gradle tooling and will switch to Buildship.
 
-The aim of this document is to provide a comparison between the two projects and to give precise steps how to migrate from the STS Gradle integration to Buildship.
+The aim of this document is to provide a comparison between STS Gradle and Buildship and to give precise steps how to migrate from one tool to another.
 
 # Differences between Buildship and STS Gradle
 
-There are a few differences between the tools in terms of features. You should consider these differences before starting the migration.
+There are a few differences between the tools in terms of features. You should consider them before starting the migration.
 
 ## Features only supported by Buildship
 - **Latest Tooling API**: Each Buildship releases come with the latest [Gradle Tooling API](https://docs.gradle.org/current/userguide/embedding.html) version which provides the best possible IDE experience for the clients.
 - **No transient dependencies**: Each project imported into Eclipse has a direct reference to all of its dependencies so that the classpath does not rely on what dependencies other modules export.
-- **Execution visualization**: The Executions view provides a visual overview how much time each steps in a build takes.
-- **Native test execution**: Users can select a Java cype or method from Java editor or from the Executions view and can launch it as Gradle test. It won't be executed by Eclipse's Junit launcher, instead Gradle will execute the test [via the Tooling API](https://docs.gradle.org/2.6/release-notes#tooling-api-testlauncher).
+- **Execution visualization**: The Executions view provides a visual overview of the build, the hierarchy of steps and the execution times.
+- **Native test execution**: Users can select a Java class or method from Java editor or from the Executions view and can launch it as Gradle test. It won't be executed by Eclipse's Junit launcher but instead Gradle will execute the test via the Tooling API [test launcher](https://docs.gradle.org/2.6/release-notes#tooling-api-testlauncher) functionality.
 
 ## Features only supported by STS Gradle
 - **Import task execution**: Users can specify tasks to be executed before the project is imported into the workspace ([link](https://github.com/spring-projects/eclipse-integration-gradle/wiki/Gradle-Import-Wizard#use-case-1-execute-cleaneclipse-eclipse-before-importing)).
-- **Shareable settings file**: The project import settings  saved in the project folders can be shared between developers ([link, last section](https://github.com/spring-projects/eclipse-integration-gradle/wiki/Gradle-Import-Wizard#enable-dependency-management)).
+- **Shareable settings file**: The project import settings saved in the project folders can be shared between developers ([link](https://github.com/spring-projects/eclipse-integration-gradle/wiki/Gradle-Import-Wizard#enable-dependency-management)).
 - **Partial import**: Clients can decide to import only a subset of modules from a multi-module build ([link](https://github.com/spring-projects/eclipse-integration-gradle/wiki/Gradle-Import-Wizard#importing-existing-gradle-projects)).
 
 Please note, that the Buildship team is working hard to implement all missing features.
