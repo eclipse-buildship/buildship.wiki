@@ -194,7 +194,7 @@ It might be a requirement to keep the Eclipse project descriptors. The import wi
 1. Follow step 1 to 5 from the previous section.
 2. When prompted choose the **Keep** Eclipse descriptors option.
 8. Wait for the import job to finish.
-9. Disable the hidden file filter in the Project/Package Explorer.
+9. Disable the hidden file filter in the Project/Package Explorer view.
 10. For all workspace projects change the files as follows:
     * _.project_ file:  
         * delete the STS Gradle nature definition: `<nature>org.springsource.ide.eclipse.gradle.core.nature</nature>`
@@ -206,17 +206,11 @@ It might be a requirement to keep the Eclipse project descriptors. The import wi
 
 <table border="0">
   <tr>
-    <td align="center">
-image1
+    <td align="center" colspan="2">
+Show hidden files in Package Explorer view
     </td>
     <td align="center">
-image2
-    </td>
-    <td align="center">
-image3
-    </td>
-    <td align="center">
-image4
+Show hidden files in Project Explorer view
     </td>
   </tr>
   <tr>
