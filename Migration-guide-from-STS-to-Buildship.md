@@ -204,12 +204,6 @@ It might be a requirement to keep the Eclipse project descriptors. The import wi
     * _.settings_ folder:  
         * delete the `.settings/gradle` subfolder.
 
-Example Eclipse project descriptors after the migration:  
-_.project_:
->! project content
-! second line
-
-
 <table border="0">
   <tr>
     <td align="center" colspan="2">
