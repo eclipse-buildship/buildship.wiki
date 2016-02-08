@@ -204,6 +204,38 @@ It might be a requirement to keep the Eclipse project descriptors. The import wi
     * _.settings_ folder:  
         * delete the `.settings/gradle` subfolder.
 
+<table border="0">
+  <tr>
+    <td align="center">
+image1
+    </td>
+    <td align="center">
+image2
+    </td>
+    <td align="center">
+image3
+    </td>
+    <td align="center">
+image4
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+<a href="images/migration/package-explorer1.png"><img src="images/migration/package-explorer1.png" width="300"></a>
+    </td>
+    <td align="center">
+<a href="images/migration/package-explorer2.png"><img src="images/migration/package-explorer2.png" width="300"></a>
+    </td>
+    <td align="center">
+<a href="images/migration/project-explorer1.png"><img src="images/migration/project-explorer1.png" width="300"></a>
+    </td>
+    <td align="center">
+<a href="images/migration/project-explorer2.png"><img src="images/migration/project-explorer2.png" width="300"></a>
+    </td>
+  </tr>
+</table>
+
+
 # Uninstall STS Gradle
 
 If none of your projects use the STS Gradle integration anymore, then you might want to uninstall the STS plugin itself. Removing features from Eclipse is a bit hidden, but it can be done with with the following steps.
