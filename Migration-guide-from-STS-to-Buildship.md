@@ -159,16 +159,16 @@ Starting from version 1.0.9 Buildship provides on option to perform a clean proj
 <table border="0">
   <tr>
     <td align="center">
-Image 1
+Project location in preferences
     </td>
     <td align="center">
-Image 2
+Remove project from workspace
     </td>
     <td align="center">
-Image 3
+Import wizard
     </td>
     <td align="center">
-Image 4
+Keep project descriptors
     </td>
   </tr>
   <tr>
