@@ -149,7 +149,7 @@ Starting from version 1.0.9 Buildship provides on option to perform a clean proj
 
 1. Install the latest Buildship release. Download locations and instructions are in the Buildship [user documentation] (https://github.com/eclipse/buildship/blob/master/docs/user/Installation.md).
 2. Note the root module location of the project you want to migrate.
-3. Delete the projects from the workspace (without deleting them physically).
+3. Delete the projects from the workspace without physically removing them from the file system.
 4. Open the Buildship import wizard and specify the root project location.
     * Optionally set the advanced options (Gradle version, JVM argument, etc.) and check the project import preview.
 5. Click _Finish_ to execute the import.
@@ -177,7 +177,7 @@ Starting from version 1.0.9 Buildship provides on option to perform a clean proj
 
 ## Advanced migration process using existing project descriptors
 
-Sometimes it a requirement to keep the Eclipse project descriptors. The import wizard still can be used, only at the last step the user should select the option to keep the descriptors. The downside is that some manual cleanup has to be done after the import finishes. Below the detailed steps how to execute the migration without overwriting the project descriptors.
+It might be a requirement to keep the Eclipse project descriptors. The import wizard still can be used, only at the last step the user should select the option to keep the descriptors. The downside is that some manual cleanup has to be done after the import finishes. Below the detailed steps how to execute the migration without overwriting the project descriptors.
 
 1. Follow step 1 to 5 from the previous section.
 2. When prompted choose the **Keep** Eclipse descriptors option.
