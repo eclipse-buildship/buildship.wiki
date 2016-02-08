@@ -205,66 +205,10 @@ It might be a requirement to keep the Eclipse project descriptors. The import wi
         * delete the `.settings/gradle` subfolder.
 
 Example Eclipse project descriptors after the migration:  
-_.project_
+_.project_:
+>! project content
+! second line
 
-	<?xml version="1.0" encoding="UTF-8"?>
-	<projectDescription>
-		<name>toolingmodel</name>
-		<comment>Project toolingmodel created by Buildship.</comment>
-		<projects>
-		</projects>
-		<buildSpec>
-			<buildCommand>
-				<name>org.eclipse.jdt.core.javabuilder</name>
-				<arguments>
-				</arguments>
-			</buildCommand>
-			<buildCommand>
-				<name>org.eclipse.buildship.core.gradleprojectbuilder</name>
-				<arguments>
-				</arguments>
-			</buildCommand>
-		</buildSpec>
-		<natures>
-			<nature>org.eclipse.buildship.core.gradleprojectnature</nature>
-			<nature>org.eclipse.jdt.core.javanature</nature>
-		</natures>
-		<filteredResources>
-			<filter>
-				<id>1454943824221</id>
-				<name></name>
-				<type>26</type>
-				<matcher>
-					<id>org.eclipse.ui.ide.multiFilter</id>
-					<arguments>1.0-projectRelativePath-matches-false-false-build</arguments>
-				</matcher>
-			</filter>
-			<filter>
-				<id>1454943824228</id>
-				<name></name>
-				<type>26</type>
-				<matcher>
-					<id>org.eclipse.ui.ide.multiFilter</id>
-					<arguments>1.0-projectRelativePath-matches-false-false-.gradle</arguments>
-				</matcher>
-			</filter>
-		</filteredResources>
-	</projectDescription>
-
-
-_.classpath_
-
-	<?xml version="1.0" encoding="UTF-8"?>
-	<classpath>
-		<classpathentry kind="src" path="src/main/java">
-			<attributes>
-				<attribute name="FROM_GRADLE_MODEL" value="true"/>
-			</attributes>
-		</classpathentry>
-		<classpathentry kind="con" path="org.eclipse.jdt.launching.JRE_CONTAINER/org.eclipse.jdt.internal.launching.macosx.MacOSXType/Java SE 8 [1.8.0_65]"/>
-		<classpathentry kind="con" path="org.eclipse.buildship.core.gradleclasspathcontainer"/>
-		<classpathentry kind="output" path="bin"/>
-	</classpath>
 
 <table border="0">
   <tr>
