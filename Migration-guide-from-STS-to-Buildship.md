@@ -18,8 +18,8 @@ There are a few differences between the tools in terms of features. You should c
 
 ## Features only supported by STS Gradle
 - **Import task execution**: Upon project import if a project configuration needs to be adjusted with Gradle tasks, users can [specify them](https://github.com/spring-projects/eclipse-integration-gradle/wiki/Gradle-Import-Wizard#use-case-1-execute-cleaneclipse-eclipse-before-importing) in the import wizard.
-- **Shareable settings file**: The project import settings saved in the project folders can be [shared](https://github.com/spring-projects/eclipse-integration-gradle/wiki/Gradle-Import-Wizard#enable-dependency-management) between developers.
-- **Partial import**: Clients can decide to [import only a subset of modules](https://github.com/spring-projects/eclipse-integration-gradle/wiki/Gradle-Import-Wizard#importing-existing-gradle-projects) from a multi-module build.
+- **Shareable settings file**: To have the same project setup across machines, the project import settings (saved in the project folders) can be [shared](https://github.com/spring-projects/eclipse-integration-gradle/wiki/Gradle-Import-Wizard#enable-dependency-management) between developers.
+- **Partial import**: In case of a large project clients can decide to [import only a subset of modules](https://github.com/spring-projects/eclipse-integration-gradle/wiki/Gradle-Import-Wizard#importing-existing-gradle-projects) from a multi-module build.
 
 Please note, that the Buildship team is working hard to implement all missing features.
 
