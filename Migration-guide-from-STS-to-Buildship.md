@@ -1,8 +1,10 @@
 # Motivation
 
-Many Eclipse users still use the Gradle Eclipse integration provided by SpringSource as part of the [Spring Tool Suite](https://spring.io/tools). But as Buildship became an eclipse.org project, the STS developers are planning to [abandon](http://docs.spring.io/sts/nan/v372/NewAndNoteworthy.html) their Gradle tooling and will switch to Buildship.
+Gradle provides tooling integration capabilities which can be used to execute and monitor builds as well as to query the details of the build. 
 
-The aim of this document is to provide a comparison between STS Gradle and Buildship and to give precise steps how to migrate from one tool to another.
+There are two major Gradle plugins exist for Eclipse: one created by SpringSource as part of the [Spring Tool Suite](https://spring.io/tools) and one called Buildship developed by Gradle Inc. Since Buildship became an eclipse.org project, the SpringSource developers are planning to [phase out](http://docs.spring.io/sts/nan/v372/NewAndNoteworthy.html) their tooling and switch to Buildship.
+
+The purpose of this document is to provide a comparison between STS Gradle and Buildship and to give precise steps on how to migrate from one tool to another.
 
 # Differences between Buildship and STS Gradle
 
