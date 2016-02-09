@@ -17,9 +17,9 @@ There are a few differences between the tools in terms of features. You should c
 - **Native test execution**: Users can select a Java class or method from Java editor or from the Executions view and can launch it as Gradle test. It won't be executed by Eclipse's Junit launcher but instead Gradle will [execute](https://github.com/eclipse/buildship/blob/master/docs/user/Overview.md#test-execution) the test via the Tooling API [test launcher](https://docs.gradle.org/2.6/release-notes#tooling-api-testlauncher) functionality.
 
 ## Features only supported by STS Gradle
-- **Import task execution**: Users can [specify](https://github.com/spring-projects/eclipse-integration-gradle/wiki/Gradle-Import-Wizard#use-case-1-execute-cleaneclipse-eclipse-before-importing) tasks to be executed before the project is imported into the workspace.
+- **Import task execution**: Upon project import if a project configuration needs to be adjusted with Gradle tasks, users can [specify them](https://github.com/spring-projects/eclipse-integration-gradle/wiki/Gradle-Import-Wizard#use-case-1-execute-cleaneclipse-eclipse-before-importing) in the import wizard.
 - **Shareable settings file**: The project import settings saved in the project folders can be [shared](https://github.com/spring-projects/eclipse-integration-gradle/wiki/Gradle-Import-Wizard#enable-dependency-management) between developers.
-- **Partial import**: Clients can decide to [import](https://github.com/spring-projects/eclipse-integration-gradle/wiki/Gradle-Import-Wizard#importing-existing-gradle-projects) only a subset of modules from a multi-module build.
+- **Partial import**: Clients can decide to [import only a subset of modules](https://github.com/spring-projects/eclipse-integration-gradle/wiki/Gradle-Import-Wizard#importing-existing-gradle-projects) from a multi-module build.
 
 Please note, that the Buildship team is working hard to implement all missing features.
 
@@ -229,7 +229,7 @@ Show hidden files in Project Explorer view
   </tr>
 </table>
 
-# Uninstall STS Gradle
+# Uninstalling STS Gradle
 
 If none of your projects use the STS Gradle integration anymore, then you might want to uninstall the STS plugin itself. Removing features from Eclipse is a bit hidden, but it can be done with with the following steps.
 - Open the Eclipse about page.
