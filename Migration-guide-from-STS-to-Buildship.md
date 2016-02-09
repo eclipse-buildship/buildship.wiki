@@ -143,9 +143,9 @@ STS project context menu
 
 # Migration process
 
-## Basic migration process using clean import
+Starting from version 1.0.9 Buildship provides on option to perform a clean project import via the import wizard. Buildship automatically detects if there are existing project descriptors at the project folders and prompts the user to keep or override those files. Unless there are advanced setting stored in the Eclipse descriptors, you should choose to override the files. If you have to keep them, then some manual cleanup is needed.
 
-Starting from version 1.0.9 Buildship provides on option to perform a clean project import via the import wizard. Buildship automatically detects if there is an existing project descriptor at the project folder and prompts the user to keep or override these files. Unless there are advanced setting stored in the Eclipse descriptors, users should choose to override the files. Below the detailed steps to execute migration using clean import.
+## Migration steps
 
 1. Install the latest Buildship release. Download locations and instructions are in the Buildship [user documentation] (https://github.com/eclipse/buildship/blob/master/docs/user/Installation.md).
 2. Note the root module location of the project you want to migrate.
@@ -153,8 +153,9 @@ Starting from version 1.0.9 Buildship provides on option to perform a clean proj
 4. Open the Buildship import wizard and specify the root project location.
     * Optionally set the advanced options (Gradle version, JVM argument, etc.) and check the project import preview.
 5. Click _Finish_ to execute the import.
-6. When prompted choose the **Overwrite** Eclipse descriptors option.
-7. Wait for the job to finish and verify that all projects have been set up properly. 
+6. When prompted, choose **Overwrite** Eclipse descriptors to perform a clean import, or choose the **Keep** option to preserve the plugin configuration.
+7. Disable the hidden file filter in the Project/Package Explorer view.
+8. For all projects, delete the `.settings/gradle` folder (it contains configuration data from STS Gradle).
 
 <table border="0">
   <tr>
@@ -187,22 +188,12 @@ Keep project descriptors
   </tr>
 </table>
 
-## Advanced migration process using existing project descriptors
-
-It might be a requirement to keep the Eclipse project descriptors. The import wizard still can be used, only at the last step the user should select the option to keep the descriptors. The downside is that some manual cleanup has to be done after the import finishes. Below the detailed steps how to execute the migration without overwriting the project descriptors.
-
-1. Follow step 1 to 5 from the previous section.
-2. When prompted choose the **Keep** Eclipse descriptors option.
-8. Wait for the import job to finish.
-9. Disable the hidden file filter in the Project/Package Explorer view.
-10. For all workspace projects change the files as follows:
-    * _.project_ file:  
-        * delete the STS Gradle nature definition: `<nature>org.springsource.ide.eclipse.gradle.core.nature</nature>`
-    * _.classpath_ file:  
-        * delete the Gradle classpath container if exists: <br/>`<classpathentry exported="true" kind="con" path="org.springsource.ide.eclipse.gradle.classpathcontainer"/>`
-        * add the Gradle classpath container to all Java project: <br/>`<classpathentry kind="con" path="org.eclipse.buildship.core.gradleclasspathcontainer"/>`
-    * _.settings_ folder:  
-        * delete the `.settings/gradle` subfolder.
+If you kept the existing Eclipse project descriptors, then change the following files in all workspace projects:
+* _.project_ file:  
+    * delete the STS Gradle nature definition: `<nature>org.springsource.ide.eclipse.gradle.core.nature</nature>`
+* _.classpath_ file:  
+    * delete the Gradle classpath container if exists: <br/>`<classpathentry exported="true" kind="con" path="org.springsource.ide.eclipse.gradle.classpathcontainer"/>`
+    * add the Gradle classpath container to all Java project: <br/>`<classpathentry kind="con" path="org.eclipse.buildship.core.gradleclasspathcontainer"/>`
 
 <table border="0">
   <tr>
