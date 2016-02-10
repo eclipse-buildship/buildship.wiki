@@ -20,6 +20,7 @@ There are a few differences between the tools in terms of features. You should c
 - **Import task execution**: Upon project import if a project configuration needs to be adjusted with Gradle tasks, users can [specify them](https://github.com/spring-projects/eclipse-integration-gradle/wiki/Gradle-Import-Wizard#use-case-1-execute-cleaneclipse-eclipse-before-importing) in the import wizard.
 - **Shareable settings file**: To have the same project setup across machines, the project import settings (saved in the project folders) can be [shared](https://github.com/spring-projects/eclipse-integration-gradle/wiki/Gradle-Import-Wizard#enable-dependency-management) between developers.
 - **Partial import**: In case of a large project clients can decide to [import only a subset of modules](https://github.com/spring-projects/eclipse-integration-gradle/wiki/Gradle-Import-Wizard#importing-existing-gradle-projects) from a multi-module build.
+- **Binary dependency substitution**: Multiple builds can be included in the same workspace, and if one build has a dependency matching to a module in the other build, then the jar dependency is replaced with a reference to the module.
 
 Please note, that the Buildship team is working hard to implement all missing features.
 
