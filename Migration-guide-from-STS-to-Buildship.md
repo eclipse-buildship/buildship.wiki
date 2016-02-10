@@ -12,7 +12,7 @@ There are a few differences between the tools in terms of features. You should c
 
 ## Features only supported by Buildship
 - **Latest Tooling API**: Each Buildship releases come with the latest [Gradle Tooling API](https://docs.gradle.org/current/userguide/embedding.html) version which provides the best possible IDE experience for the clients.
-- **Full transient closure of dependencies**: Each project imported into Eclipse has a direct reference to all of its dependencies so that the classpath does not rely on what dependencies other modules export.
+- **Full transitive closure of dependencies**: Each project imported into Eclipse has a direct reference to all of its dependencies so that the classpath does not rely on what dependencies other modules export.
 - **Execution visualization**: The [Executions view](https://github.com/eclipse/buildship/blob/master/docs/user/Overview.md#task-execution-progress) provides a visual overview of the build, the hierarchy of steps and the execution times.
 - **Native test execution**: Users can select a Java class or method from Java editor or from the Executions view and can launch it as Gradle test. It won't be executed by Eclipse's Junit launcher but instead Gradle will [execute](https://github.com/eclipse/buildship/blob/master/docs/user/Overview.md#test-execution) the test via the Tooling API [test launcher](https://docs.gradle.org/2.6/release-notes#tooling-api-testlauncher) functionality.
 
