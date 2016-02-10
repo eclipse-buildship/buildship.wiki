@@ -222,7 +222,7 @@ Show hidden files in Project Explorer view
 
 # Uninstalling STS Gradle
 
-If none of your projects use the STS Gradle integration anymore, then you might want to uninstall the STS plugin itself. Removing features from Eclipse is a bit hidden, but it can be done with with the following steps.
+If none of your projects use the STS Gradle integration anymore, then it is recommended to uninstall the STS plugin. Removing features from Eclipse is a bit hidden, but it can be done with with the following steps.
 - Open the Eclipse about page.
     - On Linux/Windows: _Menu > Help > About Eclipse_.
     - On Mac: _Menu > Eclipse > About Eclipse_.
