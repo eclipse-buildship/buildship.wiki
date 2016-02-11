@@ -144,7 +144,7 @@ STS project context menu
 
 # Migration process
 
-Starting from version 1.0.9 Buildship provides on option to perform a clean project import via the import wizard. Buildship automatically detects if there are existing project descriptors at the project folders and prompts the user to keep or override those files. Unless there are advanced setting stored in the Eclipse descriptors, you should choose to override the files. If you have to keep them, then some manual cleanup is needed.
+Starting from version 1.0.9 Buildship provides an option to perform a clean project import via the import wizard. Buildship automatically detects if there are existing project descriptors in the project folders and prompts the user to keep or override them. Unless there are advanced setting stored in the Eclipse descriptors, you should choose to override the files. If you have to keep them, then some manual cleanup is needed.
 
 ## Migration steps
 
