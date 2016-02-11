@@ -26,7 +26,7 @@ Please note, that the Buildship team is working hard to implement all missing fe
 
 # Distinction between the plugin contributions
 
-A common use-case for the migration is when both Buildship and STS Gradle is installed in Eclipse at the same time. But since both plugins provide similar UI contributions, it is hard to distinguish which one belongs to what plugin. Here is a short comparison:
+A common use-case for the migration is when Buildship and STS Gradle are both installed in Eclipse. Since both plugins provide similar UI contributions, it is hard to distinguish which one belongs to what plugin. Here is a short comparison:
 
 **Wizards**
 <table border="0">
