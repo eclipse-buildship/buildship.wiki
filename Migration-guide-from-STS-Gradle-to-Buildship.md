@@ -11,7 +11,7 @@ The purpose of this document is to provide a comparison between STS Gradle and B
 There are a few differences between the tools in terms of features. You should consider them before starting the migration.
 
 ## Features only supported by Buildship
-- **Full transitive closure of dependencies**: Each project imported into Eclipse has a direct reference to all of its dependencies so that the classpath does not rely on what dependencies other modules export.
+- **Project configuration**: Buildship automatially updates the Eclipse project configuration when the user issues a refresh. This way the IDE project and the Gradle module configuration stays as close as possible.
 - **Execution visualization**: The [Executions view](https://github.com/eclipse/buildship/blob/master/docs/user/Overview.md#task-execution-progress) provides a visual overview of the build, the hierarchy of steps and the execution times.
 - **Native test execution**: Users can select a Java class or method from Java editor or from the Executions view and can launch it as Gradle test. It won't be executed by Eclipse's Junit launcher but instead Gradle will [execute](https://github.com/eclipse/buildship/blob/master/docs/user/Overview.md#test-execution) the test via the Tooling API [test launcher](https://docs.gradle.org/2.6/release-notes#tooling-api-testlauncher) functionality.
 
@@ -20,6 +20,8 @@ There are a few differences between the tools in terms of features. You should c
 - **Shareable settings file**: To have the same project setup across machines, the project import settings (saved in the project folders) can be [shared](https://github.com/spring-projects/eclipse-integration-gradle/wiki/Gradle-Import-Wizard#enable-dependency-management) between developers.
 - **Partial import**: In case of a large project clients can decide to [import only a subset of modules](https://github.com/spring-projects/eclipse-integration-gradle/wiki/Gradle-Import-Wizard#importing-existing-gradle-projects) from a multi-module build.
 - **Binary dependency substitution**: Multiple builds can be included in the same workspace, and if one build has a dependency matching to a module in the other build, then the jar dependency is replaced with a reference to the module.
+- **Task-driven configuration**: By disabling dependency management, projects can be configured through executing tasks and refreshing project metadata from the disk.
+- **Task quick launcher**: The tasks can be revealed and executed from a quick launcher dialog which is accessible from the projects' context menu or with the ctrl+alt+shift+r shortcut.
 
 Please note, that the Buildship team is working hard to implement all missing features.
 
