@@ -22,6 +22,7 @@ There are a few differences between the tools in terms of features. You should c
 - **Binary dependency substitution**: Multiple builds can be included in the same workspace, and if one build has a dependency matching to a module in the other build, then the jar dependency is replaced with a reference to the module.
 - **Task-driven configuration**: By disabling dependency management, projects can be configured through executing tasks and refreshing project metadata from the disk.
 - **Task quick launcher**: The tasks can be revealed and executed from a quick launcher dialog which is accessible from the projects' context menu or with the ctrl+alt+shift+r shortcut.
+- **Annotation processing**: The JDT annotation processor is configured when the `spring-boot-configration-processor` is present on a project's classpath. This helps the users when they work on spring-boot applications.
 
 Please note, that the Buildship team is working hard to implement all missing features.
 
