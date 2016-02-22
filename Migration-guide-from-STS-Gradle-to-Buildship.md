@@ -73,10 +73,10 @@ STS task view
   </tr>
   <tr>
     <td align="center">
-<a href="images/migration/sts-task-view.png"><img src="images/migration/sts-task-view.png" width="300"></a>
+<a href="images/migration/buildship-task-view.png"><img src="images/migration/buildship-task-view.png" width="300"></a>
     </td>
     <td align="center">
-<a href="images/migration/buildship-task-view.png"><img src="images/migration/buildship-task-view.png" width="300"></a>
+<a href="images/migration/sts-task-view.png"><img src="images/migration/sts-task-view.png" width="300"></a>
     </td>
   </tr>
 </table>
