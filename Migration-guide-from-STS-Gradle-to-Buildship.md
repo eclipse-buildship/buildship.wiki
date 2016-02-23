@@ -1,4 +1,4 @@
-# Motivation
+﻿# Motivation
 
 Gradle provides tooling integration capabilities which can be used to execute and monitor builds as well as to query the details of the build. 
 
@@ -11,9 +11,11 @@ The purpose of this document is to provide a comparison between STS Gradle and B
 There are a few differences between the tools in terms of features. You should consider them before starting the migration.
 
 ## Features only supported by Buildship
-- **Project configuration**: Buildship automatially updates the Eclipse project configuration when the user issues a refresh. This way the IDE project and the Gradle module configuration stays as close as possible.
+- **Deep Gradle integration**: Buildship has a highly optimized integration with Gradle through the best usage of the IDE-integration interface called the [Tooling API](https://docs.gradle.org/current/userguide/embedding.html). Besides, Buildship is one of the key drivers of the Tooling API development.
+-- **Full transitive closure of dependencies**: Each project imported into Eclipse has a direct reference to all of its dependencies so that the classpath does not rely on what dependencies other modules export. This always happens automatically, without any manual configuration.
+- **Project configuration**: Buildship automatically updates the Eclipse project configuration when the user issues a refresh. This way the IDE project and the Gradle module configuration stays as close as possible.
 - **Execution visualization**: The [Executions view](https://github.com/eclipse/buildship/blob/master/docs/user/Overview.md#task-execution-progress) provides a visual overview of the build, the hierarchy of steps and the execution times.
-- **Native test execution**: Users can select a Java class or method from Java editor or from the Executions view and can launch it as Gradle test. It won't be executed by Eclipse's Junit launcher but instead Gradle will [execute](https://github.com/eclipse/buildship/blob/master/docs/user/Overview.md#test-execution) the test via the Tooling API [test launcher](https://docs.gradle.org/2.6/release-notes#tooling-api-testlauncher) functionality.
+- **Native test execution**: Users can select a Java class or method from Java editor or from the Executions view and can launch it as Gradle test. It won't be executed by Eclipse's JUnit launcher but instead Gradle will [execute](https://github.com/eclipse/buildship/blob/master/docs/user/Overview.md#test-execution) the test via the Tooling API [test launcher](https://docs.gradle.org/2.6/release-notes#tooling-api-testlauncher) functionality.
 
 ## Features only supported by STS Gradle
 - **Import task execution**: Upon project import if a project configuration needs to be adjusted with Gradle tasks, users can [specify them](https://github.com/spring-projects/eclipse-integration-gradle/wiki/Gradle-Import-Wizard#use-case-1-execute-cleaneclipse-eclipse-before-importing) in the import wizard.
@@ -24,7 +26,7 @@ There are a few differences between the tools in terms of features. You should c
 - **Task quick launcher**: The tasks can be revealed and executed from a quick launcher dialog which is accessible from the projects' context menu or with the ctrl+alt+shift+r shortcut.
 - **Annotation processing**: The [JDT annotation processor is configured](http://docs.spring.io/sts/nan/v364/NewAndNoteworthy.html) when the `spring-boot-configration-processor` is present on a project's classpath. This helps the users when they work on spring-boot applications.
 
-Please note, that the Buildship team is working hard to implement all missing features.
+Some of the above listed features of STS will soon be available in Buildship.
 
 # Distinction between the plugin contributions
 
